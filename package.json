@@ -1,0 +1,49 @@
+{
+  "name": "pdf-2-pptx",
+  "version": "1.0.0",
+  "description": "High-performance PDF to PPTX converter with Split-and-Conquer logic, OCR support, and high-fidelity Ghostscript optimization.",
+  "main": "convert.js",
+  "bin": {
+    "pdf-2-pptx": "convert.js"
+  },
+  "scripts": {
+    "test": "jest --coverage",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "pdf",
+    "pptx",
+    "converter",
+    "libreoffice",
+    "ghostscript",
+    "ocr",
+    "cli"
+  ],
+  "author": "",
+  "license": "Unlicense",
+  "type": "commonjs",
+  "dependencies": {
+    "@matbee/libreoffice-converter": "^2.6.0",
+    "commander": "^12.1.0",
+    "libreoffice-convert": "^1.8.1"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  },
+  "jest": {
+    "collectCoverageFrom": [
+      "convert.js"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 100,
+        "functions": 100,
+        "lines": 100,
+        "statements": 100
+      }
+    }
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

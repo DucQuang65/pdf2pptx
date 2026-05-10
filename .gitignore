@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Temporary files
+temp_conversion/
+*.pptx
+*.pdf
+!sample.pdf
+
+# Logs & Coverage
+logs/
+*.log
+coverage/
+.coverage
+.pytest_cache/
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db

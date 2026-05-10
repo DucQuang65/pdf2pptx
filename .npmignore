@@ -1,0 +1,22 @@
+# Exclude development files
+.github/
+.venv/
+.pytest_cache/
+__pycache__/
+coverage/
+.coverage
+tests/
+*.test.js
+test_*.py
+test_*.sh
+docs/
+
+# Exclude temporary artifacts
+temp_conversion/
+*.pdf
+*.pptx
+*.bak
+
+# Ignore local config
+.env
+package-lock.json
